@@ -1,2 +1,8 @@
 # session-expired-one-line
-A program that prints one line for the make.fun bounty "Your Session Has Expired: The One-Line Version That Hurts".
+
+Your session has expired. It's not you, it's us. Actually, it's you. Log in again and retype the password you just changed.
+
+## Run it
+
+```sh
+python main.py
